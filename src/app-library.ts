@@ -125,6 +125,8 @@ export {
   canImportMidi,
   patchMidiImportOptions,
   regenerateWithLocks,
+  prepareGrooveVariation,
+  describeMidiImportPreview,
   adoptOutsideScore,
 } from '@sudobility/music_lib';
 export {

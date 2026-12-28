@@ -74,7 +74,7 @@ export function ShortcutHelpDialog({ open, onClose, lang }: ShortcutHelpDialogPr
         rel="noopener noreferrer"
         className="mt-4 inline-block text-sm text-primary underline"
       >
-        {t('editor.shortcutsInDocs')}
+        {t('editor.shortcutsInDocs', 'Keyboard shortcuts in the docs')}
       </a>
     </FormModal>
   );

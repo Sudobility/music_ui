@@ -61,9 +61,8 @@ import {
   parseNumericDraft,
   type Clef,
   type DurationName,
-  type NoteEvent,
 } from '@sudobility/music_types';
-import { allNotes, importScore } from '../../app-library';
+import { describeMidiImportPreview, importScore } from '../../app-library';
 import type { MidiImportResult } from '../../app-library';
 import { useAppStore } from '../../app-library';
 import type { EditorStoreApi } from '../../app-library';
@@ -113,14 +112,6 @@ export type MidiImportWizardProps = {
   /** Reports a failure (context + error) to the host's toast queue; the app binds it to `reportError`. */
   onError: (err: unknown, context: string) => void;
 };
-
-/** A short, human-readable preview of the first few notes (by start tick), e.g. "C4, E4, G4, C5, ...". */
-function firstNotesPreview(notes: NoteEvent[], noNotes: string, limit = 12): string {
-  const sorted = [...notes].sort((a, b) => a.startTick - b.startTick);
-  const labels = sorted.slice(0, limit).map((n) => `${n.pitch.step}${n.pitch.octave}`);
-  if (labels.length === 0) return noNotes;
-  return labels.join(', ') + (sorted.length > limit ? ', ...' : '');
-}
 
 async function readFileAsArrayBuffer(file: File): Promise<ArrayBuffer> {
   return file.arrayBuffer();
@@ -235,10 +226,8 @@ export function MidiImportWizard({
     setError(null);
     try {
       const result = await service.import(fileBuffer, options);
-      const notes = allNotes(result.score);
       setPreview({
-        noteCount: notes.length,
-        text: firstNotesPreview(notes, t('importMidi.previewNone')),
+        ...describeMidiImportPreview(result.score, t('importMidi.previewNone')),
         warnings: result.warnings,
       });
     } catch (err) {

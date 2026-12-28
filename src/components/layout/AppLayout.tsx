@@ -68,6 +68,7 @@ import { variants } from '@sudobility/design';
 import { ICON_BUTTON_CLASS, MENU_CLASS, MENU_ITEM_CLASS, useMenu } from './app-bar-menu';
 import {
   regenerateWithLocks,
+  prepareGrooveVariation,
   scoreToTracker,
   isCleanFit,
   WRITABLE_EXPORT_FORMATS,
@@ -421,6 +422,18 @@ export function AppLayout({
     },
     [startJob, store],
   );
+
+  const varyDrums = useCallback(async () => {
+    const score = store.getState().score;
+    const request = prepareGrooveVariation(
+      score,
+      'Vary the supporting drum hits, dynamics and fills while keeping the saved groove’s core pulse. Follow the existing arrangement and keep section boundaries.',
+      lastGeneration?.request.style,
+    );
+    if (!request) return;
+    lastReplacedRangeRef.current = request.range;
+    await startJob('replace-track', request);
+  }, [lastGeneration, startJob, store]);
 
   const generateInsertedBars = useCallback(async (): Promise<void> => {
     const submission = defaultReplaceSubmission();
@@ -1119,11 +1132,13 @@ export function AppLayout({
                           generating: generation.generating || startingJob,
                           // The same request, with only the locked choices kept
                           // and everything else rolled again by the server.
-                          onGenerateAgain: (lockedKeys) =>
-                            startJob(
+                          onGenerateAgain: (lockedKeys, groove) => {
+                            return startJob(
                               'generate-score',
-                              regenerateWithLocks(lastGeneration, lockedKeys),
-                            ),
+                              regenerateWithLocks(lastGeneration, lockedKeys, groove),
+                            );
+                          },
+                          onVaryGroove: varyDrums,
                         }
                       : undefined
                   }
