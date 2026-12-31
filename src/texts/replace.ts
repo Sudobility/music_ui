@@ -1,0 +1,21 @@
+/** English texts of the `replace` group: the apps' `replace.*` i18n keys. */
+export const replace = {
+  action: 'Replace',
+  instruction: 'Instruction',
+  measuresTitle: 'Replace bars',
+  notesTitle: 'Replace notes',
+  nothingSelected: 'Select some music first.',
+  onTrack: 'track "{name}"',
+  onTracks_one: '{count} track',
+  onTracks_other: '{count} tracks',
+  preserveBoundary: 'Preserve boundary notes',
+  preserveHarmony: 'Preserve harmony',
+  preserveMelody: 'Preserve melody',
+  preserveRhythm: 'Preserve rhythm',
+  presetInstructions: 'Preset instructions',
+  summary_one: 'Replaces {count} note on {where}.',
+  summary_other: 'Replaces {count} notes on {where}.',
+  trackTitle: 'Replace track',
+  unselected_one: '{count} of them is not selected.',
+  unselected_other: '{count} of them are not selected.',
+};

@@ -56,11 +56,7 @@ Thumbs.db
 # Package lock files (auto-generated)
 package-lock.json
 yarn.lock
+bun.lock
 
 # Generated types
 types/
-
-# React Native specific
-.expo/
-ios/
-android/
