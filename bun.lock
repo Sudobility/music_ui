@@ -13,13 +13,12 @@
         "@sudobility/design": "^1.1.74",
         "@sudobility/music_client": "^0.4.118",
         "@sudobility/music_codecs": "^0.2.75",
-        "@sudobility/music_drawing": "^0.3.4",
+        "@sudobility/music_drawing": "^0.3.5",
         "@sudobility/music_editing": ">=0.0.75",
         "@sudobility/music_io": "^0.9.93",
         "@sudobility/music_lib": "^1.9.101",
         "@sudobility/music_player": "^0.1.94",
-        "@sudobility/music_spatial": "^0.1.2",
-        "@sudobility/music_spatial_core": ">=0.0.41",
+        "@sudobility/music_spatial": "^0.2.1",
         "@sudobility/music_synth_rn": ">=0.0.15",
         "@sudobility/music_types": "^0.13.75",
         "@sudobility/printing": "^0.2.1",
@@ -60,12 +59,12 @@
         "@sudobility/design": "^1.1.74",
         "@sudobility/music_client": "^0.4.118",
         "@sudobility/music_codecs": "^0.2.75",
-        "@sudobility/music_drawing": "^0.3.4",
+        "@sudobility/music_drawing": "^0.3.5",
         "@sudobility/music_editing": ">=0.0.75",
         "@sudobility/music_io": "^0.9.93",
         "@sudobility/music_lib": "^1.9.101",
         "@sudobility/music_player": "^0.1.94",
-        "@sudobility/music_spatial": "^0.1.2",
+        "@sudobility/music_spatial": "^0.2.1",
         "@sudobility/music_types": "^0.13.75",
         "@sudobility/printing": "^0.2.1",
         "@sudobility/routing": ">=0.0.4",
@@ -747,7 +746,7 @@
 
     "@sudobility/music_codecs": ["@sudobility/music_codecs@0.2.75", "https://npm.pkg.github.com/download/@sudobility/music_codecs/0.2.75/54eb1d04c73baa2731050c495314584e2ee220b8", { "peerDependencies": { "@sudobility/music_types": "^0.13.75" } }, "sha512-PFeP6JeSMKAnW2VXhO1nLtlctKsB09pa7QfseA1ApEqANngjXtikXf2BZjleBi0AvQRZR1BJBi5g4B78Mwgk3w=="],
 
-    "@sudobility/music_drawing": ["@sudobility/music_drawing@0.3.4", "https://npm.pkg.github.com/download/@sudobility/music_drawing/0.3.4/9c704af1bd4ca94e4f3a065df6c61d80a22c03f3", { "peerDependencies": { "@sudobility/music_types": "^0.13.75", "@sudobility/printing": "^0.2.1", "vexflow": "^4.2.5" } }, "sha512-dTqFmTdzcwqX1a/xPELgXV1Lnumo1BSWSwS0IA3d1FM0na7r0VApbFFLAJNmdNQDTZ0hPyZTlt2rgwh6VmjjiA=="],
+    "@sudobility/music_drawing": ["@sudobility/music_drawing@0.3.5", "https://npm.pkg.github.com/download/@sudobility/music_drawing/0.3.5/08964eab067ea5f037766f9f3114512bdfa0dc93", { "peerDependencies": { "@sudobility/music_types": "^0.13.75", "@sudobility/printing": "^0.2.1", "vexflow": "^4.2.5" } }, "sha512-JKPHoPXmJcOdvygQkaOaz8gxtXWYpsbWUzSjT9NlVqbTnhlaWlpZdzHP8diL5ehtuTXZrL9tseZDFedciBf9sg=="],
 
     "@sudobility/music_editing": ["@sudobility/music_editing@0.0.75", "https://npm.pkg.github.com/download/@sudobility/music_editing/0.0.75/7c6a9853c35332aaf40fb61b2b38521ada5a8b44", { "peerDependencies": { "@sudobility/music_types": "^0.13.75", "@sudobility/types": "^1.11.3", "immer": "^11.1.18", "react": ">=18", "zustand": ">=5" } }, "sha512-qxUdQArT9aPerOvTYwgsnKnydvbN2FJ3RZKC+M3u/UZurpLnbnMgpI8YRrDMtdJA9b5j4A/o1tF7aUsPRC6DBw=="],
 
@@ -757,9 +756,7 @@
 
     "@sudobility/music_player": ["@sudobility/music_player@0.1.94", "https://npm.pkg.github.com/download/@sudobility/music_player/0.1.94/c52f55192c2bbcf98d5468ef2dc33f8a611496dc", { "peerDependencies": { "@sudobility/music_types": "^0.13.75", "@sudobility/types": "^1.11.3", "react": ">=18.0.0" } }, "sha512-Yric6hV67sQulFjFTGd+mHkhCTDp7d6cBblXVVkOQ8bA5O1oBfDmWHjROVq0kq1kqvwU8dOXrSh72f6EJUc/2Q=="],
 
-    "@sudobility/music_spatial": ["@sudobility/music_spatial@0.1.2", "https://npm.pkg.github.com/download/@sudobility/music_spatial/0.1.2/2e02b3e8218665863569417b7033d95ee7298483", { "peerDependencies": { "@sudobility/music_spatial_core": ">=0.0.41", "@sudobility/music_types": "^0.13.75", "@sudobility/types": "^1.11.3", "@sudobility/ui": ">=0.0.13", "@sudobility/windows_canvas_rn": "^0.2.16", "react": ">=18", "react-dom": ">=18", "react-native": ">=0.74", "react-native-gesture-handler": ">=2", "react-native-reanimated": ">=4", "react-native-svg": ">=13", "react-native-webgpu": ">=0.19.0", "react-native-worklets": ">=0.5", "three": ">=0.170" } }, "sha512-4eBbzMMB10Gy2krhu00v0xR4sVWXIcbjzertMwplnIM7A5uPV2M3eYu6L5wVv7kzpjRuqOe4UeVxJavxBmWfsw=="],
-
-    "@sudobility/music_spatial_core": ["@sudobility/music_spatial_core@0.0.41", "https://npm.pkg.github.com/download/@sudobility/music_spatial_core/0.0.41/dd7eca7365eca6ca8c192d6f1228a57736696322", { "peerDependencies": { "@sudobility/music_types": "^0.13.75", "@sudobility/types": "^1.11.3", "react": ">=18", "three": "^0.160.0" } }, "sha512-DLgG22M2qODu+hBlop+RtU6txpabg7f1Nw5HOKtTbDQR5B47AhhUObuBN/44GyrckdA1VBt0ci+4gKV1wqmCZw=="],
+    "@sudobility/music_spatial": ["@sudobility/music_spatial@0.2.1", "https://npm.pkg.github.com/download/@sudobility/music_spatial/0.2.1/8c03bf57cf22e923ee5c1190524959af7e859c40", { "peerDependencies": { "@sudobility/music_types": "^0.13.75", "@sudobility/types": "^1.11.3", "@sudobility/ui": ">=0.0.13", "@sudobility/windows_canvas_rn": "^0.2.16", "react": ">=18", "react-dom": ">=18", "react-native": ">=0.74", "react-native-gesture-handler": ">=2", "react-native-reanimated": ">=4", "react-native-svg": ">=13", "react-native-webgpu": ">=0.19.0", "react-native-worklets": ">=0.5", "three": ">=0.170" } }, "sha512-f94fEJSE3j2br9V0wsio4twgLwTipExOXvbBES9mJnIVdUl9/2dXvOGrSfhjnKCfnHG2qbwEASlVBPSJUblx4Q=="],
 
     "@sudobility/music_synth_rn": ["@sudobility/music_synth_rn@0.0.15", "https://npm.pkg.github.com/download/@sudobility/music_synth_rn/0.0.15/a97f0f89eef7cbb8bc1d217e447180b0bb4d0ae5", { "peerDependencies": { "@sudobility/music_types": "^0.13.75", "@sudobility/types": "^1.11.3", "react": ">=18", "react-native": ">=0.74" } }, "sha512-y8kp+tErfNFxoaE7Xc8/pvr9/9P3f1n65SWGqgdjKKHQShBn6RhbGwk5erD8cH9Nn2jKLoKcrYX37qfZsp6qKw=="],
 
