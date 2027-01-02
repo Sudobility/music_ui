@@ -68,10 +68,13 @@ function fontParts(font: string): {
   family: string;
   weight: string;
 } {
-  const match = font.match(/(?:^|\s)(\d+(?:\.\d+)?)px\s+(.+)$/);
+  // Pixels are what the renderer sets; points are what VexFlow sets for its
+  // own text (an octave bracket's `italic 15pt Serif`), 96 to the 72.
+  const match = font.match(/(?:^|\s)(\d+(?:\.\d+)?)(px|pt)\s+(.+)$/);
   if (!match) return { size: 10, family: 'sans-serif', weight: 'normal' };
   const weight = /\bbold\b|\b[6-9]00\b/.test(font) ? '700' : '400';
-  return { size: Number(match[1]), family: match[2], weight };
+  const size = Number(match[1]) * (match[2] === 'pt' ? 96 / 72 : 1);
+  return { size, family: match[3], weight };
 }
 
 function pathArc(
